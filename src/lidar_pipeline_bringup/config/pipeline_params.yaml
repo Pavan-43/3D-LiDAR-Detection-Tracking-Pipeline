@@ -1,0 +1,35 @@
+# ============================================================
+# 3D LiDAR Pipeline — Default Parameters
+# ============================================================
+# Tune these values based on your KITTI sequences.
+# These defaults work well for typical urban driving scenes.
+
+kitti_player:
+  ros__parameters:
+    # Path to .bin files (SET THIS to your actual data path)
+    data_dir: ""
+    playback_rate: 10.0      # Hz — KITTI captures at ~10 Hz
+    loop: true               # Restart from first frame after last
+    frame_id: "velodyne"     # TF frame for the point cloud
+
+lidar_preprocessing:
+  ros__parameters:
+    # Region of Interest (passthrough filter bounds in meters)
+    # x: forward direction (positive = ahead of vehicle)
+    # y: lateral (positive = left of vehicle)
+    # z: height (negative = below sensor)
+    x_min: 0.0
+    x_max: 70.0
+    y_min: -40.0
+    y_max: 40.0
+    z_min: -2.0
+    z_max: 1.0
+
+    # Voxel grid downsampling
+    # Smaller = more detail but slower. 0.1m works well for KITTI.
+    voxel_leaf_size: 0.1
+
+    # Statistical outlier removal (set to true if you see noise)
+    use_outlier_removal: false
+    outlier_mean_k: 50
+    outlier_stddev: 1.0

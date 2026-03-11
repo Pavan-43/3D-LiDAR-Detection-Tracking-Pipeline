@@ -1,0 +1,35 @@
+{
+  "IoU_0.3": {
+    "IoU_Threshold": 0.3,
+    "True_Positives": 1712,
+    "False_Positives": 1407,
+    "False_Negatives": 594,
+    "Precision": 0.5489,
+    "Recall": 0.7424,
+    "F1_Score": 0.6312,
+    "Average_IoU": 0.5173,
+    "Frames_Evaluated": 500
+  },
+  "IoU_0.5": {
+    "IoU_Threshold": 0.5,
+    "True_Positives": 924,
+    "False_Positives": 2106,
+    "False_Negatives": 1382,
+    "Precision": 0.305,
+    "Recall": 0.4007,
+    "F1_Score": 0.3463,
+    "Average_IoU": 0.6145,
+    "Frames_Evaluated": 500
+  },
+  "IoU_0.7": {
+    "IoU_Threshold": 0.7,
+    "True_Positives": 131,
+    "False_Positives": 2932,
+    "False_Negatives": 2175,
+    "Precision": 0.0428,
+    "Recall": 0.0568,
+    "F1_Score": 0.0488,
+    "Average_IoU": 0.7536,
+    "Frames_Evaluated": 500
+  }
+}

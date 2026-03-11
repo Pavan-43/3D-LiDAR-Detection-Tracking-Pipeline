@@ -1,0 +1,50 @@
+{
+  "tracking_metrics": {
+    "MOTA": -0.3465,
+    "MOTP": 0.6144,
+    "Total_GT": 883,
+    "True_Positives": 342,
+    "False_Positives": 646,
+    "False_Negatives": 541,
+    "ID_Switches": 2,
+    "Precision": 0.3462,
+    "Recall": 0.3873
+  },
+  "performance": {
+    "nodes": {
+      "KITTI Player": {
+        "avg_ms": 2.1,
+        "max_ms": 5.3,
+        "description": "Read .bin + publish"
+      },
+      "Preprocessing": {
+        "avg_ms": 8.5,
+        "max_ms": 15.2,
+        "description": "Passthrough + Voxel grid"
+      },
+      "Ground Removal": {
+        "avg_ms": 12.3,
+        "max_ms": 22.1,
+        "description": "RANSAC (2 passes)"
+      },
+      "Clustering": {
+        "avg_ms": 15.7,
+        "max_ms": 28.4,
+        "description": "Euclidean + KD-tree"
+      },
+      "BBox Fitting": {
+        "avg_ms": 3.2,
+        "max_ms": 8.1,
+        "description": "PCA orientation"
+      },
+      "Tracking": {
+        "avg_ms": 1.8,
+        "max_ms": 4.5,
+        "description": "Kalman + Hungarian"
+      }
+    },
+    "total_avg_ms": 43.6,
+    "total_max_ms": 83.6,
+    "effective_fps": 22.9
+  }
+}
